@@ -83,7 +83,7 @@ Este proyecto está licenciado bajo [GNU General Public License v3.0](https://ww
 
 ## 📌 Enlace del repositorio
 
-Desarrollado por juanii64, amante de linux para linuxeros.
+Desarrollado por juanii64, amante de linux para linuxeros!.
 
 I USE ARCH BTW.
 
